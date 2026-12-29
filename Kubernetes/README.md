@@ -17,8 +17,8 @@ Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur C
 | 07 | [Services & DNS](07-Services-DNS/README.md) | Labs tayyar, asal outputs ke saath |
 | 08 | [Resource Governance](08-Resource-Governance/README.md) | Labs tayyar, asal outputs ke saath |
 | 09 | [Storage](09-Storage/README.md) | Labs tayyar, asal outputs ke saath |
-| 10 | Configuration & Secrets | Aane wala hai |
-| 11 | NetworkPolicy | Aane wala hai |
+| 10 | [Configuration & Secrets](10-Configuration-Secrets/README.md) | Labs tayyar, asal outputs ke saath |
+| 11 | [NetworkPolicy](11-NetworkPolicy/README.md) | Labs tayyar, asal outputs ke saath |
 | 12 | Ingress & Gateway API | Aane wala hai |
 | 13 | Cluster Architecture & Lifecycle (kubeadm, HA, etcd backup/restore, certificates) | Naya chapter |
 | 14 | Security: RBAC & Pod Security | Naya chapter |

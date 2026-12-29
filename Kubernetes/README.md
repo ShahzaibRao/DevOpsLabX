@@ -27,3 +27,13 @@ Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur C
 | 17 | [Supply Chain & Runtime Security](17-Supply-Chain-Runtime-Security/README.md) | Labs tayyar, asal outputs ke saath |
 
 Maujooda folders (`01-Pod-Fundamentals` se `09-Network-Policies` tak) apni jagah barqarar hain; naye chapters isi map ke hisaab se judte jayenge aur har chapter ki labs asal outputs ke saath update hoti jayengi.
+
+## Purane Chapters (Performed Labs Ke Saath)
+
+Purane folders bhi update ho gaye hain, har purani file ke muqabil performed lab hai, purani files delete nahi huin:
+
+- [05-Health-Services](05-Health-Services/README.md)
+- [06-Resource-Governance](06-Resource-Governance/README.md)
+- [07-Storage](07-Storage/README.md)
+- [08-Configuration](08-Configuration/README.md)
+- [09-Network-Policies](09-Network-Policies/README.md)

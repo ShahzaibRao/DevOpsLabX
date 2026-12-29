@@ -14,7 +14,7 @@ Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur C
 | 04 | [Deployments & Scaling](04-Deployments-Scaling/README.md) | Labs tayyar, asal outputs ke saath |
 | 05 | [Workloads beyond Deployment](05-Workloads/README.md) | Labs tayyar, asal outputs ke saath |
 | 06 | [Health, Probes & Lifecycle](06-Health-Probes/README.md) | Labs tayyar, asal outputs ke saath |
-| 07 | Services & DNS | Aane wala hai |
+| 07 | [Services & DNS](07-Services-DNS/README.md) | Labs tayyar, asal outputs ke saath |
 | 08 | Resource Governance | Aane wala hai |
 | 09 | Storage | Aane wala hai |
 | 10 | Configuration & Secrets | Aane wala hai |

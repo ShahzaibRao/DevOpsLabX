@@ -9,7 +9,7 @@ Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur C
 | Chapter | Mozu | Halat |
 |---|---|---|
 | 01 | [Pod Fundamentals](01-Pod-Fundamentals/README.md) | Labs tayyar, asal outputs ke saath |
-| 02 | Resource Management | Perform ho raha hai |
+| 02 | [Resource Management](02-Resource-Management/README.md) | Labs tayyar, asal outputs ke saath |
 | 03 | Scheduling | Aane wala hai |
 | 04 | Deployments & Scaling | Aane wala hai |
 | 05 | Workloads beyond Deployment (DaemonSet, StatefulSet, Job, CronJob) | Naya chapter |

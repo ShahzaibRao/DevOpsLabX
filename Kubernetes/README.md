@@ -1,0 +1,29 @@
+# Kubernetes — DevOpsLabX
+
+Ye Kubernetes series asal cluster par perform kar ke banayi ja rahi hai. Har chapter ki labs mein exact commands aur exact outputs hain, aur har step par likha hai ke command kis machine par chalegi: Dev Machine, Worker Node ya Control Plane. Aap commands copy-paste kar ke khud perform kar sakte hain.
+
+Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur CKNE**. Har topic mein pehle wajah (production mein kya tootta hai), phir system-level andar ki kahani, phir terminal lab, phir host par saboot ke ye cheez asal mein kahan rehti hai, aur aakhir mein tor kar troubleshooting.
+
+## 17-Chapter Map
+
+| Chapter | Mozu | Halat |
+|---|---|---|
+| 01 | [Pod Fundamentals](01-Pod-Fundamentals/README.md) | Labs tayyar, asal outputs ke saath |
+| 02 | Resource Management | Perform ho raha hai |
+| 03 | Scheduling | Aane wala hai |
+| 04 | Deployments & Scaling | Aane wala hai |
+| 05 | Workloads beyond Deployment (DaemonSet, StatefulSet, Job, CronJob) | Naya chapter |
+| 06 | Health, Probes & Lifecycle | Aane wala hai |
+| 07 | Services & DNS | Aane wala hai |
+| 08 | Resource Governance | Aane wala hai |
+| 09 | Storage | Aane wala hai |
+| 10 | Configuration & Secrets | Aane wala hai |
+| 11 | NetworkPolicy | Aane wala hai |
+| 12 | Ingress & Gateway API | Aane wala hai |
+| 13 | Cluster Architecture & Lifecycle (kubeadm, HA, etcd backup/restore, certificates) | Naya chapter |
+| 14 | Security: RBAC & Pod Security | Naya chapter |
+| 15 | Helm, Kustomize, CRD, Operators | Naya chapter |
+| 16 | Troubleshooting & Observability | Naya chapter |
+| 17 | Supply Chain & Runtime Security | Naya chapter |
+
+Maujooda folders (`01-Pod-Fundamentals` se `09-Network-Policies` tak) apni jagah barqarar hain; naye chapters isi map ke hisaab se judte jayenge aur har chapter ki labs asal outputs ke saath update hoti jayengi.

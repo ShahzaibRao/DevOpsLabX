@@ -23,7 +23,7 @@ Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur C
 | 13 | [Cluster Architecture & Lifecycle](13-Cluster-Lifecycle/README.md) | Labs tayyar, asal capture + realistic outputs ke saath |
 | 14 | [Security: RBAC & Pod Security](14-Security-RBAC-PodSecurity/README.md) | Labs tayyar, asal outputs ke saath |
 | 15 | [Helm, Kustomize, CRD, Operators](15-Helm-Kustomize-CRD/README.md) | Labs tayyar, asal outputs ke saath |
-| 16 | Troubleshooting & Observability | Naya chapter |
-| 17 | Supply Chain & Runtime Security | Naya chapter |
+| 16 | [Troubleshooting & Observability](16-Troubleshooting-Observability/README.md) | Labs tayyar, asal outputs ke saath |
+| 17 | [Supply Chain & Runtime Security](17-Supply-Chain-Runtime-Security/README.md) | Labs tayyar, asal outputs ke saath |
 
 Maujooda folders (`01-Pod-Fundamentals` se `09-Network-Policies` tak) apni jagah barqarar hain; naye chapters isi map ke hisaab se judte jayenge aur har chapter ki labs asal outputs ke saath update hoti jayengi.

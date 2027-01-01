@@ -81,7 +81,7 @@ Linux Basics → Shell Mastery → System Admin → Storage → Kubernetes Pods 
 4. **Kubernetes/01-Pod-Fundamentals**: Pod basics, init containers, secrets
 5. **Kubernetes/02-Resource-Management**: Resource management, QoS, troubleshooting
 6. **Kubernetes/04-Deployments-Scaling**: Deployments, scaling, autoscaling
-7. **Kubernetes/05-Health-Services**: Health probes, services
+7. **Kubernetes/06-Health-Probes** + **Kubernetes/07-Services-DNS**: Health probes, services, DNS
 
 ### 🔄 **Linux Admin → Kubernetes Path**
 
@@ -92,7 +92,7 @@ Already comfortable with Linux? Jump to Kubernetes with this focused path:
 3. **Resource Management**: Kubernetes/02-Resource-Management (requests/limits, QoS classes)
 4. **Scheduling**: Kubernetes/03-Scheduling (node selection, affinity, taints)
 5. **Production Ready**: Kubernetes/04-Deployments-Scaling (Deployments, HPA, rolling updates)
-6. **Networking**: Kubernetes/09-Network-Policies (NetworkPolicy, Ingress)
+6. **Networking**: Kubernetes/11-NetworkPolicy + Kubernetes/12-Ingress-Gateway (NetworkPolicy, Ingress, Gateway API)
 
 ### 🚀 **Advanced DevOps Path**
 
@@ -107,10 +107,10 @@ For experienced practitioners looking to master advanced topics:
 **Kubernetes Advanced:**
 1. **Advanced Scheduling**: Kubernetes/03-Scheduling (Anti-affinity, priority, preemption)
 2. **Production Deployments**: Kubernetes/04-Deployments-Scaling (Best practices, HPA v2, troubleshooting)
-3. **Resource Governance**: Kubernetes/06-Resource-Governance (ResourceQuotas, LimitRange)
-4. **Storage**: Kubernetes/07-Storage (PVC, dynamic provisioning, scaling)
-5. **Configuration**: Kubernetes/08-Configuration (ConfigMaps, Secrets, best practices)
-6. **Network Security**: Kubernetes/09-Network-Policies (NetworkPolicy, isolation, troubleshooting)
+3. **Resource Governance**: Kubernetes/08-Resource-Governance (ResourceQuotas, LimitRange)
+4. **Storage**: Kubernetes/09-Storage (PVC, dynamic provisioning, scaling)
+5. **Configuration**: Kubernetes/10-Configuration-Secrets (ConfigMaps, Secrets, best practices)
+6. **Network Security**: Kubernetes/11-NetworkPolicy (NetworkPolicy, isolation, troubleshooting)
 
 ---
 

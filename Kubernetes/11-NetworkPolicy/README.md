@@ -9,4 +9,11 @@
 - [CNI Enforcement, Flannel Vs Calico Aur Cilium](07-cni-enforcement-flannel-calico-cilium-lab.md)
 - [Node Aur Pod Level Encryption, mTLS Identity](08-encryption-mtls-identity-lab.md)
 
-Purani files apne asal maqam par barqarar hain, ye labs asal captured outputs ke saath nayi hain.
+## Notes
+
+- [12.1 Kubernetes_NetworkPolicy.md](12.1%20Kubernetes_NetworkPolicy.md)
+- [12.2  Kubernetes_NetworkPolicy.md](12.2%20%20Kubernetes_NetworkPolicy.md)
+- [12.3 Kubernetes_Egress_Rules.md](12.3%20Kubernetes_Egress_Rules.md)
+- [12.4 Kubernetes_Default_Deny.md](12.4%20Kubernetes_Default_Deny.md)
+- [12.5 Advanced_NetworkPolicy.md](12.5%20Advanced_NetworkPolicy.md)
+- [12.6 NetworkPolicy_Troubleshooting.md](12.6%20NetworkPolicy_Troubleshooting.md)

@@ -66,6 +66,45 @@ Events:
 
 Multi-Attach error trap ki pehchan hai. Format ki misal hai.
 
+## End-To-End: NodePort Ke Peeche PVC Wala App
+
+Storage aur Service ko jor kar poora safar dekhein: PVC wala Deployment bahar NodePort se khule, data likha jaye, Pod delete ho, naya Pod wohi data bahar dikhaye. Dono hisse asal capture mein alag alag hue thay: NodePort 30614 dono nodes par chala, aur PVC ka data Pod delete ke baad barqarar raha.
+
+YAML file (Dev Machine):
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata: {name: website-svc}
+spec:
+  type: NodePort
+  selector: {app: nginx}
+  ports:
+  - {port: 80, targetPort: 80, nodePort: 30614}
+```
+
+Command (Dev Machine):
+
+```bash
+kubectl apply -f service-node-port.yaml && kubectl get svc website-svc
+```
+
+Output:
+
+```
+service/website-svc created
+website-svc   NodePort   10.102.35.61   <none>   80:30614/TCP
+```
+
+Phir kisi bhi node ke IP par bahar se check karein, node IP apne cluster ka lagayein. Command (Dev Machine):
+
+```bash
+curl -s http://<node-ip>:30614
+```
+
+Matlab: Bahar se wohi data nazar aata hai jo PVC par likha tha. Pod delete kar ke naya Pod aaye to bhi wohi data milega, kyun ke PVC wohi hai. Bas scaling par ReadWriteOnce wala trap yaad rakhein jo upar dekha.
+
+
 ## Yaad rakhein
 
 To Deployment aur PVC ka mel scaling par toot jata hai. Agle topic mein CSI architecture samjhenge, ke storage driver Kubernetes se judta kaise hai.

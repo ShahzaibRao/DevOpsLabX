@@ -11,4 +11,11 @@
 - [Encryption at Rest, etcd Mein Secret Mehfooz](09-encryption-at-rest-etcd-lab.md)
 - [External Secrets, Sealed Secrets, Rotation Aur Checksum Rollout](10-external-secrets-sealed-secrets-rotation-lab.md)
 
-Purani files apne asal maqam par barqarar hain, ye labs asal captured outputs ke saath nayi hain.
+## Notes
+
+- [11.1Kubernetes_ConfigMaps.md](11.1Kubernetes_ConfigMaps.md)
+- [11.2 Kubernetes_Secrets.md](11.2%20Kubernetes_Secrets.md)
+- [11.3 K8s_Config__Volume_Mounts.md](11.3%20K8s_Config__Volume_Mounts.md)
+- [11.4 Always_Use_`stringData`.md](11.4%20Always_Use_%60stringData%60.md)
+- [11.5 Lock_Down_K8s_Configs.md](11.5%20Lock_Down_K8s_Configs.md)
+- [11.6 K8s_Config___Secrets.md](11.6%20K8s_Config___Secrets.md)

@@ -95,6 +95,13 @@ Error from server (Forbidden): pods "small-pod" is forbidden: minimum cpu usage 
 
 Min se kam request bhi reject.
 
+## CPU Aur Memory Units Ka Hisaab
+
+LimitRange ki values parhne se pehle units saaf rakhein. CPU mein 1000m matlab 1 poora core, 500m matlab aadha core, 100m matlab core ka daswaan hissa. Sirf CPU par LimitRange lagayein to memory par is file se koi pabandi nahi lagti, aur CPU limit ka asar throttling hai: container marta nahi, sust ho jata hai. Host par saboot mein 50000/100000 dikhe to matlab 500m limit hai.
+
+Memory mein Mi matlab 1024 wali ginati hai, 256Mi matlab 256 guna 1024 guna 1024 bytes. Sirf memory par LimitRange bhi lag sakta hai, default 256Mi, defaultRequest 128Mi, min 64Mi, max 512Mi jaisi had ke saath. CPU se farq yaad rakhein: memory limit cross ho to container OOMKilled hota hai, exit code 137 ke saath, throttling nahi hoti.
+
+
 ## Yaad rakhein
 
 To LimitRange default bhi deta hai aur min max ki hadd bhi. Agle topic mein dekhenge ke ephemeral storage aur PVC par LimitRange kaise lagta hai, aur quota ka HPA ke saath kya taluq hai.

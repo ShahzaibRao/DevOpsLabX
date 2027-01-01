@@ -26,14 +26,6 @@ Series ka target hands-on Kubernetes certifications hain: **CKA, CKAD, CKS aur C
 | 16 | [Troubleshooting & Observability](16-Troubleshooting-Observability/README.md) | Labs tayyar, asal outputs ke saath |
 | 17 | [Supply Chain & Runtime Security](17-Supply-Chain-Runtime-Security/README.md) | Labs tayyar, asal outputs ke saath |
 
-Maujooda folders (`01-Pod-Fundamentals` se `09-Network-Policies` tak) apni jagah barqarar hain; naye chapters isi map ke hisaab se judte jayenge aur har chapter ki labs asal outputs ke saath update hoti jayengi.
+Har chapter folder mein usi chapter ki labs aur notes hain, numbering 01 se 17 tak ek hi map par hai, koi duplicate chapter nahi.
 
-## Purane Chapters (Performed Labs Ke Saath)
-
-Purane folders bhi update ho gaye hain, har purani file ke muqabil performed lab hai, purani files delete nahi huin:
-
-- [05-Health-Services](05-Health-Services/README.md)
-- [06-Resource-Governance](06-Resource-Governance/README.md)
-- [07-Storage](07-Storage/README.md)
-- [08-Configuration](08-Configuration/README.md)
-- [09-Network-Policies](09-Network-Policies/README.md)
+Certification scenarios kis chapter mein aate hain, is ki tafseel [Scenario-Chapter-Mapping.md](Scenario-Chapter-Mapping.md) mein hai.

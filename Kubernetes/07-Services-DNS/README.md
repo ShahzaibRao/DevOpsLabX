@@ -15,4 +15,7 @@ Service stable address hai, endpoints asal Pods hain, DNS naam ko address banata
 - [CoreDNS, Cluster Ke Naamon Ka Daftar](07-coredns-lab.md)
 - [kube-proxy Aur iptables, Packet Asal Mein Jata Kaise Hai](08-kube-proxy-iptables-lab.md)
 
-Purani health-services files `../05-Health-Services/` mein apni jagah barqarar hain, delete nahi ki gayeen. Is chapter ki labs unhi topics ko naye 17-chapter map ke hisaab se asal outputs ke saath dobara perform kar ke banayi gayi hain.
+## Notes
+
+- [7.4 Mastering_ClusterIP_Service.md](7.4%20Mastering_ClusterIP_Service.md)
+- [7.5 Unlocking_k3s_with_NodePort.md](7.5%20Unlocking_k3s_with_NodePort.md)

@@ -78,6 +78,25 @@ Output:
 
 Matlab: Doosre worker node par bhi wohi jawab, darwaza har node par hai.
 
+## k3s Par NodePort Aur Range Ka Asal Error
+
+k3s par aksar ek hi machine hoti hai, wahan NodePort bahar se access ka sab se asaan rasta hai. Tareeqa wohi hai jo upar kiya: Service type NodePort, port 30000-32767 range mein. Farq sirf itna hai ke k3s mein Traefik pehle se hota hai, is liye wahan aksar Ingress istemal hota hai. Ye note realistic format mein hai, capture k3s par nahi hua tha.
+
+NodePort mein 80 jaisa port dene par asal captured error ye aaya tha. Command (Dev Machine):
+
+```bash
+kubectl apply -f nodeport.yaml
+```
+
+Output:
+
+```
+The Service "web" is invalid: spec.ports[0].nodePort: Invalid value: 80: provided port is not in the valid range. The range of valid ports is 30000-32767
+```
+
+Matlab: NodePort sirf 30000-32767 range mein milta hai, 80 jaisa port NodePort nahi ban sakta.
+
+
 ## Yaad rakhein
 
 To NodePort matlab har node par khula darwaza, ek hi port, peeche wohi Service aur wohi endpoints. Agle topic mein LoadBalancer, ExternalName aur headless Service dekhenge, teeno ka kaam bilkul alag hai.

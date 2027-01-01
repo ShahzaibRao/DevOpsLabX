@@ -86,6 +86,37 @@ readiness-svc   10.244.x.x:80   1m
 
 Matlab: File bante hi probe kamyab, Pod 1/1, endpoint wapas aa gaya. IP aap ke cluster par mukhtalif hoga.
 
+## Extra Break — iptables DROP Aur Process Kill (Realistic Format)
+
+Ye hissa format ki misal hai, asal capture file-test se hua tha, is liye output ka dawa nahi, sirf tareeqa hai. Farq asal mein dekhna ho to do alag tor karein.
+
+Pehla tor, traffic roko, process zinda rakho. Command (Worker Node, jis node par Pod hai):
+
+```bash
+sudo iptables -I INPUT -p tcp --dport 80 -j DROP
+```
+
+Phir Dev Machine se check karein:
+
+```bash
+kubectl get pods && kubectl get endpoints readiness-svc
+```
+
+Matlab: Readiness fail hogi, endpoint khaali ho jayega, lekin RESTARTS nahi barhega, kyun ke process zinda hai, sirf jawab nahi de raha. Kaam ho jaye to Worker Node par rule wapas hata dein:
+
+```bash
+sudo iptables -D INPUT -p tcp --dport 80 -j DROP
+```
+
+Doosra tor, process hi maar do. Command (Dev Machine):
+
+```bash
+kubectl exec readiness-pod -- kill 1
+```
+
+Matlab: Ab liveness bhi fail hogi aur kubelet container restart karega, RESTARTS barh jayega. Yehi asal farq hai: readiness traffic band karti hai, liveness container dobara chalati hai.
+
+
 ## Recap
 
 Agle topic mein startupProbe hai, jo in dono ki ek purani uljhan hal karta hai, wo application jo shuru hone mein hi bohat waqt leti hai.

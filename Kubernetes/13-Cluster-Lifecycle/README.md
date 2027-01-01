@@ -12,4 +12,4 @@
 - [IPAM, Pod CIDR Allocation Aur CIDR Exhaustion](10-ipam-pod-cidr-allocation-exhaustion-lab.md)
 - [Multi-Interface Pods, Multus Intro](11-multi-interface-pods-multus-lab.md)
 
-Purani files apne asal maqam par barqarar hain, ye labs asal captured outputs ke saath nayi hain. Destructive steps par saaf warning hai, woh apne alag cluster par ehtiyat se karein.
+Ye labs asal captured outputs ke saath hain. Destructive steps par saaf warning hai, woh apne alag cluster par ehtiyat se karein.

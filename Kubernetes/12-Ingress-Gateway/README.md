@@ -11,4 +11,11 @@
 - [Cross-Cluster Service Discovery Aur Load Balancing](09-cross-cluster-service-discovery-lab.md)
 - [LLM Traffic Optimization, Gateway API Inference Routing](10-llm-traffic-optimization-inference-routing-lab.md)
 
-Purani files apne asal maqam par barqarar hain, ye labs asal captured outputs aur saaf label kiye gaye realistic install formats ke saath nayi hain.
+## Notes
+
+- [13.1 Ingress__Cluster_Front_Door.md](13.1%20Ingress__Cluster_Front_Door.md)
+- [13.2 K3s_Ingress_Routing_with_Traefik.md](13.2%20K3s_Ingress_Routing_with_Traefik.md)
+- [13.3 Securing_Kubernetes_Ingress.md](13.3%20Securing_Kubernetes_Ingress.md)
+- [13.4 Ingress_Path-Based_Routing.md](13.4%20Ingress_Path-Based_Routing.md)
+- [13.5 Ingress__Power_of_Annotations.md](13.5%20Ingress__Power_of_Annotations.md)
+- [13.6 Future_of_K8s_Networking.md](13.6%20Future_of_K8s_Networking.md)

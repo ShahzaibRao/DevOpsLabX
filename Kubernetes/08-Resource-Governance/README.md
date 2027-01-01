@@ -6,4 +6,10 @@
 - [Ephemeral Storage, PVC LimitRange Aur Quota HPA Taluq](04-limitrange-ephemeral-pvc-hpa-lab.md)
 - [Namespace Isolation, Deewar Kitni Pakki Hai](05-namespace-isolation-multitenancy-lab.md)
 
-Purani files is folder ke asal maqam par barqarar hain, ye labs asal captured outputs ke saath nayi hain.
+## Notes
+
+- [8.1 Taming_K8s_ResourceQuotas.md](8.1%20Taming_K8s_ResourceQuotas.md)
+- [8.2 Kubernetes_Resource_Quotas.md](8.2%20Kubernetes_Resource_Quotas.md)
+- [8.3 K8s_LimitRange_Rulebook.md](8.3%20K8s_LimitRange_Rulebook.md)
+- [8.4 K8s__The_CPU_LimitRange.md](8.4%20K8s__The_CPU_LimitRange.md)
+- [8.5 K8s_Memory_LimitRange.md](8.5%20K8s_Memory_LimitRange.md)

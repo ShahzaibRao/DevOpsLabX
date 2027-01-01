@@ -62,6 +62,37 @@ persistentvolumeclaim/data-pvc   Bound    pvc-1234abcd-5678-90ef-ghij-klmnopqrst
 
 PVC bante hi PV khud bana aur bind ho gaya. Format ki misal hai, asal naam aap ke cluster par mukhtalif hoga.
 
+## NFS Dynamic Provisioner Ka Workflow (Realistic Format)
+
+Dynamic provisioning ka ek aam setup NFS provisioner hai: StorageClass provisioner ko batati hai, PVC aate hi provisioner NFS par directory bana kar PV khud bana deta hai. Is lab cluster mein koi StorageClass nahi thi, asal capture mein `kubectl get storageclass` par No resources found aaya tha, is liye ye workflow realistic format mein hai. Apne provisioner ka asal naam lagayein.
+
+YAML file (Dev Machine):
+
+```yaml
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata: {name: nfs-dynamic}
+provisioner: example.com/nfs-provisioner   # apne provisioner ka naam
+reclaimPolicy: Delete
+volumeBindingMode: WaitForFirstConsumer
+```
+
+Command (Dev Machine):
+
+```bash
+kubectl apply -f pvc-dynamic.yaml && kubectl get pvc,pv
+```
+
+Output (realistic format):
+
+```
+persistentvolumeclaim/data created
+data   Bound   pvc-3f2a1b   1Gi   RWO   nfs-dynamic
+```
+
+Matlab: Provisioner ne PV khud banaya aur PVC Bound ho gaya. WaitForFirstConsumer ho to PV tab banta hai jab Pod schedule ho jaye, taake storage sahi jagah bane.
+
+
 ## Yaad rakhein
 
 To StorageClass storage ka template hai, dynamic provisioning khudkar hai, WaitForFirstConsumer zone ka khayal rakhta hai. Agle topic mein ek mashhoor trap dekhenge, Deployment ke saath PVC lagana.

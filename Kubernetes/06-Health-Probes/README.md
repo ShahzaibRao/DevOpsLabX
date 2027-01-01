@@ -12,3 +12,9 @@ Pods ki sehat ke test aur band hone ka saleeqa: liveness, readiness, startupProb
 - [Probe Types Aur Timing Ka Hisaab](04-probe-types-timing-lab.md)
 - [Lifecycle Hooks, postStart Aur preStop](05-lifecycle-hooks-lab.md)
 - [Graceful Shutdown, Request Adhoori Na Mare](06-graceful-shutdown-lab.md)
+
+## Notes
+
+- [7.1 Kubernetes_Liveness_Probes.md](7.1%20Kubernetes_Liveness_Probes.md)
+- [7.2 K8s_Health_Probes.md](7.2%20K8s_Health_Probes.md)
+- [7.3 Mastering_Lifecycle_Hooks.md](7.3%20Mastering_Lifecycle_Hooks.md)
